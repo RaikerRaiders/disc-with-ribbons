@@ -2,6 +2,8 @@
 
 Интерактивное визуальное моделирование поверхностей, получаемых приклеиванием перекрученных/неперекрученных ленточек между краевыми окружностями иероглифа, с вычислением гомеоморфного типа (сфера с `g` ручками / `h` дырками / `m` пленками Мёбиуса).
 
+https://old.mccme.ru//circles//oim/home/combtop13.htm#fivt, course `Introduction to topology; discrete structures and algorithms in topology` (Russian: `Введение в топологию; дискретные структуры и алгоритмы в топологии`) by A. Rukhovich and A. Skopenkov at Moscow Institute of Physics and Technology.
+
 Пользователь может:
 
 - Выбирать точку на краевой окружности и приклеивать в этой точке **ленточку** (прямоугольную полоску).
